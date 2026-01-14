@@ -1,0 +1,19 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /identity
+
+spring:
+  datasource:
+    url: ${DBMS_CONNECTION}
+    driverClassName: "com.mysql.cj.jdbc.Driver"
+    username: ${DBMS_USERNAME}
+    password: ${DBMS_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+jwt:
+  signerKey: "7qHuEgdOAmexqdoWtkw51YLL4CHJ8SBiHAaLrI1VvO3+9VFMda7nKxB9dbvasfHf\n"
+  valid-duration: 20 #seconds
+  refreshable-duration: 120 #seconds

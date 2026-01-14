@@ -1,0 +1,3 @@
+jwt:
+  valid-duration: 40 #seconds
+  refreshable-duration: 240 #seconds
